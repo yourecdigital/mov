@@ -1,13 +1,44 @@
 "use client";
 
-import { useActionState } from "react";
+import { useState } from "react";
 import { motion } from "motion/react";
-import { submitLead, type LeadState } from "@/app/actions";
 
-const initial: LeadState = { ok: false };
+const MAILBOX = "hello@mov.social";
 
 export default function Contact() {
-  const [state, action, pending] = useActionState(submitLead, initial);
+  const [sent, setSent] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    const name = String(data.get("name") ?? "").trim();
+    const contact = String(data.get("contact") ?? "").trim();
+    const budget = String(data.get("budget") ?? "").trim();
+    const message = String(data.get("message") ?? "").trim();
+
+    if (name.length < 2 || contact.length < 3) {
+      setError("Укажите имя и контакт");
+      return;
+    }
+
+    const body = [
+      `Имя: ${name}`,
+      `Контакт: ${contact}`,
+      budget && `Бюджет: ${budget}`,
+      message && `О проекте: ${message}`,
+    ]
+      .filter(Boolean)
+      .join("\n");
+
+    window.location.href = `mailto:${MAILBOX}?subject=${encodeURIComponent(
+      `Заявка от ${name}`,
+    )}&body=${encodeURIComponent(body)}`;
+
+    setError(null);
+    setSent(true);
+  }
 
   return (
     <section id="contact" className="relative overflow-hidden py-28 md:py-40">
@@ -38,7 +69,7 @@ export default function Contact() {
         </div>
 
         <div className="rounded-3xl border border-line bg-bg-soft p-7 md:p-9">
-          {state.ok ? (
+          {sent ? (
             <motion.div
               initial={{ opacity: 0, scale: 0.96 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -55,7 +86,7 @@ export default function Contact() {
               </p>
             </motion.div>
           ) : (
-            <form action={action} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-5">
               <Field name="name" label="Имя" placeholder="Как к вам обращаться" />
               <Field
                 name="contact"
@@ -80,16 +111,13 @@ export default function Contact() {
                 />
               </div>
 
-              {state.error && (
-                <p className="text-sm text-accent">{state.error}</p>
-              )}
+              {error && <p className="text-sm text-accent">{error}</p>}
 
               <button
                 type="submit"
-                disabled={pending}
                 className="w-full rounded-full bg-fg px-7 py-3.5 font-600 text-bg transition-transform duration-300 hover:scale-[1.02] disabled:opacity-60"
               >
-                {pending ? "Отправляем…" : "Заказать созвон"}
+                Заказать созвон
               </button>
             </form>
           )}

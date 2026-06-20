@@ -1,0 +1,165 @@
+[
+  {
+    "id": "seed-01",
+    "slug": "lorem-vega",
+    "name": "Lorem Vega",
+    "category": "directors",
+    "title": "Постановщик · нарративная режиссура",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Lorem City",
+    "rank": 1,
+    "featured": true,
+    "tags": [
+      "Lorem",
+      "Ipsum",
+      "Dolor"
+    ],
+    "accent": "#ff5a3c",
+    "reel": "linear-gradient(135deg, #2a0a05 0%, #ff5a3c 100%)",
+    "createdAt": "2026-01-02T10:00:00.000Z"
+  },
+  {
+    "id": "seed-02",
+    "slug": "ipsum-noir",
+    "name": "Ipsum Noir",
+    "category": "operators",
+    "title": "DOP · свет и оптика",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Sit Amet",
+    "rank": 2,
+    "featured": true,
+    "tags": [
+      "Anamorphic",
+      "Consectetur"
+    ],
+    "accent": "#3c7bff",
+    "reel": "linear-gradient(135deg, #05122a 0%, #3c7bff 100%)",
+    "createdAt": "2026-01-03T10:00:00.000Z"
+  },
+  {
+    "id": "seed-03",
+    "slug": "dolor-flux",
+    "name": "Dolor Flux",
+    "category": "motion",
+    "title": "Motion · 3D и процедурная графика",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Adipiscing",
+    "rank": 3,
+    "featured": true,
+    "tags": [
+      "Houdini",
+      "Tempor"
+    ],
+    "accent": "#9b5cff",
+    "reel": "linear-gradient(135deg, #16052a 0%, #9b5cff 100%)",
+    "createdAt": "2026-01-04T10:00:00.000Z"
+  },
+  {
+    "id": "seed-04",
+    "slug": "amet-cut",
+    "name": "Amet Cut",
+    "category": "editors",
+    "title": "Монтаж · ритм и драматургия",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Elit Bay",
+    "rank": 4,
+    "featured": false,
+    "tags": [
+      "Rhythm",
+      "Incididunt"
+    ],
+    "accent": "#1fd1a5",
+    "reel": "linear-gradient(135deg, #052a1f 0%, #1fd1a5 100%)",
+    "createdAt": "2026-01-05T10:00:00.000Z"
+  },
+  {
+    "id": "seed-05",
+    "slug": "magna-type",
+    "name": "Magna Type",
+    "category": "graphic",
+    "title": "Граф-дизайн · айдентика и постеры",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Aliqua",
+    "rank": 5,
+    "featured": false,
+    "tags": [
+      "Type",
+      "Veniam"
+    ],
+    "accent": "#ffb43c",
+    "reel": "linear-gradient(135deg, #2a1c05 0%, #ffb43c 100%)",
+    "createdAt": "2026-01-06T10:00:00.000Z"
+  },
+  {
+    "id": "seed-06",
+    "slug": "nostrud-flow",
+    "name": "Nostrud Flow",
+    "category": "uxui",
+    "title": "UX/UI · продуктовая эстетика",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Minim",
+    "rank": 6,
+    "featured": false,
+    "tags": [
+      "Product",
+      "Exercitation"
+    ],
+    "accent": "#ff3c98",
+    "reel": "linear-gradient(135deg, #2a0518 0%, #ff3c98 100%)",
+    "createdAt": "2026-01-07T10:00:00.000Z"
+  },
+  {
+    "id": "seed-07",
+    "slug": "tempor-frame",
+    "name": "Tempor Frame",
+    "category": "directors",
+    "title": "Постановщик · рекламная режиссура",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Labore",
+    "rank": 7,
+    "featured": false,
+    "tags": [
+      "Commercial",
+      "Aliquip"
+    ],
+    "accent": "#ff7a3c",
+    "reel": "linear-gradient(135deg, #2a1005 0%, #ff7a3c 100%)",
+    "createdAt": "2026-01-08T10:00:00.000Z"
+  },
+  {
+    "id": "seed-08",
+    "slug": "veniam-lens",
+    "name": "Veniam Lens",
+    "category": "operators",
+    "title": "DOP · документальная съёмка",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Commodo",
+    "rank": 8,
+    "featured": false,
+    "tags": [
+      "Doc",
+      "Consequat"
+    ],
+    "accent": "#3cd6ff",
+    "reel": "linear-gradient(135deg, #05222a 0%, #3cd6ff 100%)",
+    "createdAt": "2026-01-09T10:00:00.000Z"
+  },
+  {
+    "id": "seed-09",
+    "slug": "aliqua-render",
+    "name": "Aliqua Render",
+    "category": "motion",
+    "title": "Motion · титры и брендинг в движении",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "location": "Ullamco",
+    "rank": 9,
+    "featured": false,
+    "tags": [
+      "Titles",
+      "Laboris"
+    ],
+    "accent": "#7c5cff",
+    "reel": "linear-gradient(135deg, #0e052a 0%, #7c5cff 100%)",
+    "createdAt": "2026-01-10T10:00:00.000Z"
+  }
+]

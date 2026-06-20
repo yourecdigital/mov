@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 150; \"HOME: $\\($r.StatusCode\\) / len $\\($r.Content.Length\\)\"; foreach\\($t in @\\('Полный список','Индекс','Лучшие из лучших','Рейтинг креаторов','Соберём команду'\\)\\){ if\\($r.Content -match [regex]::Escape\\($t\\)\\){\"OK: $t\"}else{\"MISS: $t\"} } } catch { \"ERROR: $\\($_.Exception.Message\\)\" })"
+    ]
+  }
+}

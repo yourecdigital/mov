@@ -31,12 +31,25 @@ npm run build    # статический экспорт в ./out
 - `/creators`, `/projects`, `/contact` — разделы витрины.
 - `/artists/[slug]` — страница артиста (генерируется для каждого артиста).
 
-## Деплой
+## Деплой (GitHub Pages)
 
 Сайт собирается как статический экспорт (`output: "export"`) и публикуется на
-**GitHub Pages** через GitHub Actions ([.github/workflows/deploy.yml](.github/workflows/deploy.yml)).
-Пуш в ветку `main` автоматически пересобирает и публикует сайт. Базовый путь
-для project-сайта (`/<repo>`) подставляется автоматически из `configure-pages`.
+**GitHub Pages** из ветки `gh-pages`. Базовый путь project-сайта задаётся
+переменными окружения при сборке.
+
+Пересобрать и опубликовать:
+
+```bash
+# 1. собрать статику с базовым путём /<repo>
+GITHUB_PAGES=true PAGES_BASE_PATH=/mov npm run build
+
+# 2. опубликовать содержимое ./out в ветку gh-pages
+git --work-tree=out checkout --orphan gh-pages 2>/dev/null || git --work-tree=out symbolic-ref HEAD refs/heads/gh-pages
+git --work-tree=out add -A
+git --work-tree=out commit -m "Deploy"
+git push -f origin gh-pages
+git checkout -f main
+```
 
 ## Данные
 
